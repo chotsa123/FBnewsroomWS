@@ -1,0 +1,351 @@
+@media only screen and (min-width: 200px) and (max-width: 575px){
+
+
+    /* ========== RESPONSIVE CSS FOR MOBILE ========== */
+  header {
+    display: none;
+  }
+
+  .main-section-main-TEXT,
+  .main-section {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .main-section {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .left-box,
+  .right-box,
+  .right-item,
+  .right-text,
+  .right-image {
+    width: 100%;
+    flex: 100%;
+  }
+
+  .left-box img,
+  .right-image img {
+    height: auto;
+    max-height: 300px;
+  }
+
+  .right-item {
+    flex-direction: column;
+  }
+
+  .right-text h2 {
+    font-size: 22px;
+  }
+
+  .right-text h3 {
+    font-size: 14px;
+  }
+
+  .right-text h4 {
+    font-size: 11px;
+  }
+
+
+
+
+
+
+   .container {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .left, .right {
+    flex-basis: 100%;
+    padding-left: 0;
+  }
+
+  .left h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .left h2 {
+    margin-top: 10px;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .left p {
+    display: none;
+  }
+
+  .left h3 {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .right img {
+    width: 100%;
+    height: auto;
+  }
+
+  .blue-line-section2 {
+  margin: auto;
+  }
+
+
+
+
+
+
+  .main-3-container {
+    flex-direction: column;
+    width: 95%;
+    padding: 0 10px;
+  }
+
+  .main-3-left
+  {
+    display: none;
+  }
+
+  .main-3-right {
+    gap: 15px;
+  }
+
+  .main-3-block {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main-3-text {
+    flex-basis: 100%;
+  }
+
+  .main-3-text h1 {
+    font-size: 18px;
+  }
+
+  .main-3-underline {
+    width: 80px;
+    height: 2px;
+    margin: 6px 0 10px;
+  }
+
+  .main-3-text h2 {
+    font-size: 16px;
+  }
+
+  .main-3-text p {
+    font-size: 12px;
+  }
+
+  .main-3-text h4 {
+    font-size: 14px;
+  }
+
+  .main-3-image {
+    flex-basis: 100%;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .main-3-image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .main-custom-button {
+    justify-content: center;
+    font-size: 14px;
+    margin-top: 20px;
+  }
+
+  .main-icon-circle {
+    width: 26px;
+    height: 26px;
+  }
+
+  .main-icon-circle i {
+    font-size: 12px;
+  }
+
+  .main-button-text {
+    font-size: 14px;
+  }
+
+  .main-hr-line {
+    height: 0.5px;
+    margin-bottom: 15px;
+  }
+
+
+
+
+
+   .four-part-section {
+    flex-direction: column;
+    padding: 20px;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .part {
+    width: 100%;
+  }
+
+  .part-btn {
+    justify-content: flex-start;
+  }
+
+  .part-left h1 {
+    font-size: 20px;
+  }
+
+
+  .main5 {
+    flex-direction: column;
+    padding: 30px 20px;
+    gap: 20px;
+  }
+
+  .part {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .social-icons {
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .social-icons i {
+    font-size: 18px;
+    padding: 8px;
+  }
+
+
+
+  .main5-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .footer-left {
+    padding: 6px 14px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+    .footer-left li {
+      font-size: 10px;
+  } 
+
+  .footer-btn {
+    margin: auto;
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+
+
+  .main5 {
+    flex-direction: column;
+    padding: 30px 20px;
+    gap: 0px;
+  }
+  .part h1,
+  .part ul {
+    display: none;
+  }
+
+  .mobile-headings {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .mobile-headings h1 {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .mobile-headings hr {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    margin: 4px 0 10px;
+  }
+
+  .social-icons {
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .social-icons i {
+    font-size: 18px;
+    padding: 8px;
+  }
+
+  .main5-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .footer-left {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .footer-btn {
+    align-self: flex-start;
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+
+
+
+
+  .mobile-header {
+    width: 100%;
+    height: 80px;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Center align overall */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 0 16px;
+  }
+
+  /* Make logo centered absolutely */
+  .mobile-logo {
+    position: absolute;
+    left: 44%;
+  }
+
+  .mobile-logo img {
+    height: 32px;
+    object-fit: contain;
+  }
+
+  .mobile-menu-icon {
+    position: absolute;
+    left: 16px;
+  }
+
+  .mobile-menu-icon i {
+    font-size: 20px;
+    color: #000;
+    cursor: pointer;
+  }
+
+}
